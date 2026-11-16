@@ -38,7 +38,8 @@
     "Diana",
     "Ana",
     "Ridhiman",
-    "Jack"
+    "Jack",
+    "Harry"
   ],
   "groups": {
     "Centris": [
@@ -54,9 +55,9 @@
       "Paul",
       "Alex",
       "Jakub",
-      "Luxmi",
       "Chris",
-      "Eric"
+      "Eric",
+      "Harry"
     ],
     "Real Estate": [
       "Marian",
@@ -130,7 +131,8 @@
     "Tony": 52,
     "Hec": 83,
     "Satya": 114,
-    "Jack": 55
+    "Jack": 55,
+    "Harry": 73
   },
   "pokemonTalkChance": 60,
   "pokemonWalkGap": 20,
